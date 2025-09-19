@@ -1,0 +1,7 @@
+echo "# sweet-catalogo" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/tejedafashion2023-cmyk/sweet-catalogo.git
+ git push -u origin main
